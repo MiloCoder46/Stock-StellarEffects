@@ -13,3 +13,5 @@ Shaddy
 Shabby
 Deferred
 ParallaxContinued
+
+Forum: https://forum.kerbalspaceprogram.com/topic/232304-stock-stellar-effects-v100/
